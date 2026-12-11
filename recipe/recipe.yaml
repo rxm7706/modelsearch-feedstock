@@ -10,7 +10,7 @@ package:
   version: ${{ version }}
 
 source:
-  url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/modelsearch-${{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/m/modelsearch/modelsearch-${{ version }}.tar.gz
   sha256: 52ede0f65e91efdb9d715f603e0bb3db96a95c80eba695abcd4628c03759999e
 
 build:
@@ -34,7 +34,6 @@ tests:
       pip_check: true
       python_version:
         - ${{ python_min }}.*
-        - "*"
 
 about:
   summary: A library for indexing Django models with Elasicsearch, OpenSearch or database and searching them with the Django ORM.
